@@ -1,10 +1,10 @@
-# 🎵 Beatify Tune Hub
+#  Beatify Tune Hub
 
 A full-stack music streaming and management platform developed as a Software Engineering project. Beatify Tune Hub provides dedicated interfaces for Listeners, Artists, and Administrators, enabling music discovery, playlist management, artist analytics, content moderation, and platform administration within a single application.
 
 ---
 
-## 📖 Overview
+##  Overview
 
 Beatify Tune Hub is designed to deliver a modern music streaming experience while providing powerful management tools for artists and administrators. The platform implements role-based access control, ensuring each user interacts with features tailored to their responsibilities.
 
@@ -12,9 +12,9 @@ The project follows software engineering principles including requirement analys
 
 ---
 
-## ✨ Features
+##  Features
 
-### 🎧 Listener Features
+###  Listener Features
 
 * Browse and explore music albums
 * Search songs by name
@@ -23,7 +23,7 @@ The project follows software engineering principles including requirement analys
 * Stream and play music
 * Personalized music experience
 
-### 🎤 Artist Features
+###  Artist Features
 
 * Artist dashboard
 * Upload and manage music content
@@ -31,7 +31,7 @@ The project follows software engineering principles including requirement analys
 * Monitor listener engagement
 * View earnings and revenue insights
 
-### 🛡️ Admin Features
+###  Admin Features
 
 * User management
 * Role management
@@ -40,13 +40,13 @@ The project follows software engineering principles including requirement analys
 * Content moderation tools
 * Administrative controls
 
-### 🎙️ Podcast Support
+###  Podcast Support
 
 * Browse podcasts
 * Manage podcast content
 * Category-based organization
 
-### 🔐 Security & Access Control
+###  Security & Access Control
 
 * Authentication system
 * Role-Based Access Control (RBAC)
@@ -54,7 +54,7 @@ The project follows software engineering principles including requirement analys
 
 ---
 
-## 🛠️ Technology Stack
+##  Technology Stack
 
 ### Frontend
 
@@ -80,7 +80,7 @@ The project follows software engineering principles including requirement analys
 
 ### Admin Dashboard
 
-![Admin Dashboard](screenshots/admind-ashboard.png)
+![Admin Dashboard](screenshots/admin-dashboard.png)
 
 ### Artist Dashboard
 
@@ -118,15 +118,7 @@ Checkout the screenshots folder to see more image of the website.
 
 ---
 
-## 🎥 Video Demonstration
-
-Video presentation link:
-
-**[Add YouTube/Drive video link here]**
-
----
-
-## 👨‍💻 My Contributions
+##  My Contributions
 
 As a UI Designer and Developer, my responsibilities included:
 
@@ -139,7 +131,7 @@ As a UI Designer and Developer, my responsibilities included:
 
 ---
 
-## 👥 Team Members
+##  Team Members
 
 * Ahmed Shahzad — Team Lead / Developer
 * Muhammad Bilal Azher — Requirement Engineer / Tester
@@ -147,7 +139,7 @@ As a UI Designer and Developer, my responsibilities included:
 
 ---
 
-## 🚀 Installation
+##  Installation
 
 Clone the repository:
 
@@ -175,12 +167,12 @@ npm run dev
 
 ---
 
-## 📚 Academic Information
+##  Academic Information
 
 This project was developed as part of the Software Engineering course at FAST National University of Computer and Emerging Sciences (FAST-NUCES).
 
 ---
 
-## 📄 License
+##  License
 
 This repository is intended for educational and portfolio purposes.
